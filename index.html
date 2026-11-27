@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manso Brima Marah | Engineer &amp; Web Developer</title>
+  <meta name="description" content="Manso Brima Marah: electronics and telecommunication engineering student at Fourah Bay College who builds web apps for students in Sierra Leone.">
+
+  <link rel="stylesheet" href="./style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Icon set: one <symbol> per icon, reused with <use href="#i-name"> -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-4 1.3-4-2-6-2.5M15 21v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.1-7-11a7 7 0 0 1 14 0c0 4.9-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-school" viewBox="0 0 24 24"><path d="M22 9L12 4 2 9l10 5 10-5z"/><path d="M6 11v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5v14zM4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></symbol>
+    <symbol id="i-work" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></symbol>
+    <symbol id="i-chip" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="1.5"/><rect x="9.5" y="9.5" width="5" height="5"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></symbol>
+    <symbol id="i-brain" viewBox="0 0 24 24"><circle cx="5" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="19" cy="18" r="2"/><path d="M6.7 7.1l3.6 3.8M6.7 16.9l3.6-3.8M13.7 10.9l3.6-3.8M13.7 13.1l3.6 3.8"/></symbol>
+    <symbol id="i-teach" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M7 20l3-4M17 20l-3-4M7 8h6M7 11h10"/></symbol>
+  </svg>
+</head>
+
+<body>
+  <main>
+
+    <!-- ===================== SIDEBAR ===================== -->
+    <aside class="sidebar" data-sidebar>
+      <div class="sidebar-info">
+        <figure class="avatar-box">
+          <!-- Filled live from the GitHub API (assignment bonus) -->
+          <img id="gh-avatar" src="./assets/manso.jpg" alt="Manso Brima Marah" width="80">
+        </figure>
+        <div class="info-content">
+          <h1 class="name" id="gh-name" title="Manso Brima Marah">Manso Brima Marah</h1>
+          <p class="title">Engineer &amp; web developer</p>
+        </div>
+        <button class="info_more-btn" data-sidebar-btn aria-label="Show contacts">
+          <span>Show Contacts</span>
+          <svg class="ic"><use href="#i-down"/></svg>
+        </button>
+      </div>
+
+      <div class="sidebar-info_more">
+        <div class="separator"></div>
+        <ul class="contacts-list">
+          <li class="contact-item">
+            <div class="icon-box"><svg class="ic"><use href="#i-mail"/></svg></div>
+            <div class="contact-info">
+              <p class="contact-title">Email</p>
+              <a href="mailto:mansomarah45@gmail.com" class="contact-link">mansomarah45@gmail.com</a>
+            </div>
+          </li>
+          <li class="contact-item">
+            <div class="icon-box"><svg class="ic"><use href="#i-github"/></svg></div>
+            <div class="contact-info">
+              <p class="contact-title">GitHub · <span class="inline" id="gh-repos">…</span> public repos</p>
+              <a href="https://github.com/Manso-prog" target="_blank" rel="noopener" class="contact-link" id="gh-link">@Manso-prog</a>
+            </div>
+          </li>
+          <li class="contact-item">
+            <div class="icon-box"><svg class="ic"><use href="#i-school"/></svg></div>
+            <div class="contact-info">
+              <p class="contact-title">Studying</p>
+              <p class="contact-text">Fourah Bay College</p>
+            </div>
+          </li>
+          <li class="contact-item">
+            <div class="icon-box"><svg class="ic"><use href="#i-pin"/></svg></div>
+            <div class="contact-info">
+              <p class="contact-title">Location</p>
+              <address>Freetown, Sierra Leone</address>
+            </div>
+          </li>
+        </ul>
+        <div class="separator"></div>
+        <ul class="social-list">
+          <li class="social-item"><a href="https://github.com/Manso-prog" target="_blank" rel="noopener" class="social-link" aria-label="GitHub"><svg class="ic"><use href="#i-github"/></svg></a></li>
+          <li class="social-item"><a href="mailto:mansomarah45@gmail.com" class="social-link" aria-label="Email"><svg class="ic"><use href="#i-mail"/></svg></a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- ===================== MAIN ===================== -->
+    <div class="main-content">
+
+      <nav class="navbar">
+        <ul class="navbar-list">
+          <li class="navbar-item"><button class="navbar-link active" data-nav-link>About</button></li>
+          <li class="navbar-item"><button class="navbar-link" data-nav-link>Resume</button></li>
+          <li class="navbar-item"><button class="navbar-link" data-nav-link>Portfolio</button></li>
+          <li class="navbar-item"><button class="navbar-link" data-nav-link>Contact</button></li>
+        </ul>
+      </nav>
+
+      <!-- ===== ABOUT ===== -->
+      <article class="about active" data-page="about">
+        <header><h2 class="h2 article-title">About me</h2></header>
+
+        <section class="about-text">
+          <p>
+            I'm an electronics and telecommunication engineering student at Fourah Bay College in Freetown,
+            and I build web apps that solve real problems for students in Sierra Leone.
+          </p>
+          <p>
+            My best-known project, EduGuide AI, helps students who have just finished WASSCE find the
+            university programmes they actually qualify for. I also tutor Year 2 students in Engineering
+            Mathematics and built the attendance and notes systems my class uses.
+          </p>
+        </section>
+
+        <section class="service">
+          <h3 class="h3 service-title">What I'm doing</h3>
+          <ul class="service-list">
+            <li class="service-item">
+              <div class="service-icon-box"><svg class="ic ic-lg"><use href="#i-code"/></svg></div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Web development</h4>
+                <p class="service-item-text">Live web apps with React 19, TanStack, Firebase and Supabase.</p>
+              </div>
+            </li>
+            <li class="service-item">
+              <div class="service-icon-box"><svg class="ic ic-lg"><use href="#i-chip"/></svg></div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Electronics &amp; circuits</h4>
+                <p class="service-item-text">Digital logic design and simulation in Multisim and Tinkercad.</p>
+              </div>
+            </li>
+            <li class="service-item">
+              <div class="service-icon-box"><svg class="ic ic-lg"><use href="#i-brain"/></svg></div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">AI &amp; signals</h4>
+                <p class="service-item-text">Neural networks in Python and signal analysis in MATLAB.</p>
+              </div>
+            </li>
+            <li class="service-item">
+              <div class="service-icon-box"><svg class="ic ic-lg"><use href="#i-teach"/></svg></div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Teaching</h4>
+                <p class="service-item-text">Peer tutor for FENG 210 Engineering Mathematics.</p>
+              </div>
+            </li>
+          </ul>
+        </section>
+
+        <section class="numbers">
+          <h3 class="h3 service-title">EduGuide AI in numbers</h3>
+          <ul class="numbers-list">
+            <li class="content-card"><data value="860">860+</data><span>unique visitors</span></li>
+            <li class="content-card"><data value="1000">1,000+</data><span>sessions</span></li>
+            <li class="content-card"><data value="238">238</data><span>profiles completed</span></li>
+            <li class="content-card"><data value="116">116</data><span>eligibility checks</span></li>
+          </ul>
+          <p class="fine-print">Anonymous analytics, approximate unique browsers, November 2026.</p>
+        </section>
+      </article>
+
+      <!-- ===== RESUME ===== -->
+      <article class="resume" data-page="resume">
+        <header><h2 class="h2 article-title">Resume</h2></header>
+
+        <section class="timeline">
+          <div class="title-wrapper">
+            <div class="icon-box"><svg class="ic"><use href="#i-book"/></svg></div>
+            <h3 class="h3">Education</h3>
+          </div>
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Fourah Bay College, University of Sierra Leone</h4>
+              <span>2022 — 2027 (expected)</span>
+              <p class="timeline-text">Electronics &amp; Telecommunication Engineering, Department of Electrical and Electronics Engineering.</p>
+            </li>
+          </ol>
+        </section>
+
+        <section class="timeline">
+          <div class="title-wrapper">
+            <div class="icon-box"><svg class="ic"><use href="#i-work"/></svg></div>
+            <h3 class="h3">Experience</h3>
+          </div>
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Web developer · BringAm Restaurant</h4>
+              <span>2026 — Present</span>
+              <p class="timeline-text">Working with a remote team on distance-based delivery pricing with the Google Maps API, set up across 20 delivery zones in Freetown. Built and deployed a QR-code sign-out app with Firebase.</p>
+            </li>
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Intern · World-Link Sierra Leone</h4>
+              <span>Aug — Nov 2026</span>
+              <p class="timeline-text">Designed and developed a draft company website for this Starlink reseller, covering its Starlink, solar and CCTV services.</p>
+            </li>
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Peer tutor &amp; developer · FENG 210</h4>
+              <span>2026 — Present</span>
+              <p class="timeline-text">Tutor Year 2 Engineering Mathematics and built the class attendance site and a device-locked notes portal.</p>
+            </li>
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Creator · EduGuide AI</h4>
+              <span>Live project</span>
+              <p class="timeline-text">Designed and built a university-admissions advisor used by 860+ visitors.</p>
+            </li>
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Contributor · UniVybe</h4>
+              <span>Team project</span>
+              <p class="timeline-text">Contributed to a platform bringing learning, resources and opportunities together for university students.</p>
+            </li>
+          </ol>
+        </section>
+
+        <section class="skill">
+          <h3 class="h3 skills-title">My skills</h3>
+          <div class="skills-list content-card skills-groups">
+            <div>
+              <h4 class="h5">Engineering</h4>
+              <ul class="tag-list">
+                <li>Digital logic design</li><li>Electronic CAD</li><li>Multisim</li><li>Tinkercad</li>
+                <li>MATLAB</li><li>Signal analysis</li><li>Neural networks (Python)</li><li>Networking</li>
+              </ul>
+            </div>
+            <div>
+              <h4 class="h5">Web</h4>
+              <ul class="tag-list">
+                <li>HTML</li><li>CSS</li><li>JavaScript</li><li>React 19</li><li>TanStack</li>
+                <li>Firebase</li><li>Supabase</li><li>AI-assisted development</li><li>Learning: Node.js</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+      </article>
+
+      <!-- ===== PORTFOLIO ===== -->
+      <article class="portfolio" data-page="portfolio">
+        <header><h2 class="h2 article-title">Portfolio</h2></header>
+
+        <section class="projects">
+          <ul class="filter-list">
+            <li class="filter-item"><button class="active" data-filter-btn>All</button></li>
+            <li class="filter-item"><button data-filter-btn>Web apps</button></li>
+            <li class="filter-item"><button data-filter-btn>Engineering</button></li>
+          </ul>
+
+          <div class="filter-select-box">
+            <button class="filter-select" data-select>
+              <div class="select-value" data-selecct-value>Select category</div>
+              <div class="select-icon"><svg class="ic"><use href="#i-down"/></svg></div>
+            </button>
+            <ul class="select-list">
+              <li class="select-item"><button data-select-item>All</button></li>
+              <li class="select-item"><button data-select-item>Web apps</button></li>
+              <li class="select-item"><button data-select-item>Engineering</button></li>
+            </ul>
+          </div>
+
+          <ul class="project-list">
+            <li class="project-item active" data-filter-item data-category="web apps">
+              <a href="https://eduguideai.app" target="_blank" rel="noopener">
+                <figure class="project-img">
+                  <div class="project-item-icon-box"><svg class="ic"><use href="#i-eye"/></svg></div>
+                  <img src="./assets/eduguideai.jpg" alt="EduGuide AI homepage" loading="lazy">
+                </figure>
+                <h3 class="project-title">EduGuide AI</h3>
+                <p class="project-category">Web app · 860+ visitors</p>
+              </a>
+            </li>
+            <li class="project-item active" data-filter-item data-category="web apps">
+              <a href="https://feng210-notes.web.app/" target="_blank" rel="noopener">
+                <figure class="project-img">
+                  <div class="project-item-icon-box"><svg class="ic"><use href="#i-eye"/></svg></div>
+                  <img src="./assets/notes.jpg" alt="FENG 210 Worked Notes portal" loading="lazy">
+                </figure>
+                <h3 class="project-title">FENG 210 notes portal</h3>
+                <p class="project-category">Web app · device-locked access</p>
+              </a>
+            </li>
+            <li class="project-item active" data-filter-item data-category="web apps">
+              <a href="https://manso-prog.github.io/register/demo.html" target="_blank" rel="noopener">
+                <figure class="project-img">
+                  <div class="project-item-icon-box"><svg class="ic"><use href="#i-eye"/></svg></div>
+                  <img src="./assets/register.jpg" alt="FENG 210 attendance site" loading="lazy">
+                </figure>
+                <h3 class="project-title">FENG 210 attendance</h3>
+                <p class="project-category">Web app · live demo</p>
+              </a>
+            </li>
+            <li class="project-item active" data-filter-item data-category="web apps">
+              <a href="https://qrcode-66e3f.web.app/exit.html" target="_blank" rel="noopener">
+                <figure class="project-img">
+                  <div class="project-item-icon-box"><svg class="ic"><use href="#i-eye"/></svg></div>
+                  <img src="./assets/qr-signout.jpg" alt="QR sign-out exit screen" loading="lazy">
+                </figure>
+                <h3 class="project-title">QR sign-out wall</h3>
+                <p class="project-category">Web app · Firebase</p>
+              </a>
+            </li>
+            <li class="project-item active" data-filter-item data-category="web apps">
+              <a href="https://univybesl.com" target="_blank" rel="noopener">
+                <figure class="project-img">
+                  <div class="project-item-icon-box"><svg class="ic"><use href="#i-eye"/></svg></div>
+                  <img src="./assets/univibe.jpg" alt="UniVybe homepage" loading="lazy">
+                </figure>
+                <h3 class="project-title">UniVybe</h3>
+                <p class="project-category">Web app · contributor</p>
+              </a>
+            </li>
+            <li class="project-item active" data-filter-item data-category="engineering">
+              <a href="./assets/comparator.jpg" target="_blank" rel="noopener">
+                <figure class="project-img circuit">
+                  <div class="project-item-icon-box"><svg class="ic"><use href="#i-eye"/></svg></div>
+                  <img src="./assets/comparator.jpg" alt="Magnitude comparator built from 74HC logic ICs" loading="lazy">
+                </figure>
+                <h3 class="project-title">Magnitude comparator</h3>
+                <p class="project-category">Engineering · 74HC logic, Tinkercad</p>
+              </a>
+            </li>
+            <li class="project-item active" data-filter-item data-category="engineering">
+              <a href="./assets/subtractor.jpg" target="_blank" rel="noopener">
+                <figure class="project-img circuit">
+                  <div class="project-item-icon-box"><svg class="ic"><use href="#i-eye"/></svg></div>
+                  <img src="./assets/subtractor.jpg" alt="Full subtractor built from 74HC logic ICs" loading="lazy">
+                </figure>
+                <h3 class="project-title">Full subtractor</h3>
+                <p class="project-category">Engineering · 74HC logic, Tinkercad</p>
+              </a>
+            </li>
+          </ul>
+        </section>
+      </article>
+
+      <!-- ===== CONTACT ===== -->
+      <article class="contact" data-page="contact">
+        <header><h2 class="h2 article-title">Contact</h2></header>
+
+        <section class="mapbox" data-mapbox>
+          <figure>
+            <iframe src="https://maps.google.com/maps?q=Freetown,%20Sierra%20Leone&z=12&output=embed"
+              width="400" height="300" loading="lazy" title="Map of Freetown, Sierra Leone"></iframe>
+          </figure>
+        </section>
+
+        <section class="contact-form">
+          <h3 class="h3 form-title">Contact form</h3>
+          <!-- No server needed: sending opens the visitor's email app with the message filled in -->
+          <form class="form" data-form>
+            <div class="input-wrapper">
+              <input type="text" name="fullname" class="form-input" placeholder="Full name" required data-form-input>
+              <input type="email" name="email" class="form-input" placeholder="Email address" required data-form-input>
+            </div>
+            <textarea name="message" class="form-input" placeholder="Your message" required data-form-input></textarea>
+            <button class="form-btn" type="submit" disabled data-form-btn>
+              <svg class="ic"><use href="#i-send"/></svg>
+              <span>Send Message</span>
+            </button>
+          </form>
+        </section>
+      </article>
+
+    </div>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
