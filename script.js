@@ -59,14 +59,37 @@ formInputs.forEach((input) => {
   });
 });
 
-form.addEventListener("submit", function (e) {
+const formStatus = document.querySelector("[data-form-status]");
+
+// Sends the message to my Gmail through FormSubmit (free, no server needed)
+form.addEventListener("submit", async function (e) {
   e.preventDefault();
-  const name = form.fullname.value.trim();
-  const email = form.email.value.trim();
-  const message = form.message.value.trim();
-  const subject = encodeURIComponent(`Portfolio message from ${name}`);
-  const body = encodeURIComponent(`${message}\n\n${name}\n${email}`);
-  window.location.href = `mailto:mansomarah45@gmail.com?subject=${subject}&body=${body}`;
+  formBtn.setAttribute("disabled", "");
+  formStatus.className = "form-status";
+  formStatus.textContent = "Sending…";
+  try {
+    const response = await fetch("https://formsubmit.co/ajax/mansomarah45@gmail.com", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "Accept": "application/json" },
+      body: JSON.stringify({
+        name: form.fullname.value.trim(),
+        email: form.email.value.trim(),
+        message: form.message.value.trim(),
+        _subject: `Portfolio message from ${form.fullname.value.trim()}`,
+        _template: "table",
+        _captcha: "false"
+      })
+    });
+    if (!response.ok) throw new Error(`FormSubmit error ${response.status}`);
+    form.reset();
+    formStatus.classList.add("ok");
+    formStatus.textContent = "Thanks! Your message was sent. I'll reply by email.";
+  } catch (error) {
+    console.error(error);
+    formBtn.removeAttribute("disabled");
+    formStatus.classList.add("err");
+    formStatus.textContent = "Sorry, it didn't send. Please email me at mansomarah45@gmail.com.";
+  }
 });
 
 // ===== page navigation (About / Resume / Portfolio / Contact) =====

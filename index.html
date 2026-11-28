@@ -347,7 +347,7 @@
 
         <section class="contact-form">
           <h3 class="h3 form-title">Contact form</h3>
-          <!-- No server needed: sending opens the visitor's email app with the message filled in -->
+          <!-- Messages are delivered to my Gmail by FormSubmit (formsubmit.co); no server of my own needed -->
           <form class="form" data-form>
             <div class="input-wrapper">
               <input type="text" name="fullname" class="form-input" placeholder="Full name" required data-form-input>
@@ -358,6 +358,7 @@
               <svg class="ic"><use href="#i-send"/></svg>
               <span>Send Message</span>
             </button>
+            <p class="form-status" data-form-status aria-live="polite"></p>
           </form>
         </section>
       </article>
