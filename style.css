@@ -1932,3 +1932,26 @@ textarea.form-input::-webkit-resizer { display: none; }
 
 /* keep real capitalisation in names and titles */
 .timeline-item-title, .project-title, .project-category, .service-item-title { text-transform: none; }
+
+/* show screenshots from the top-left, so logos and headings aren't cut off */
+.project-img img { object-position: top left; }
+
+/* phones: compact project rows (thumbnail left, text right) */
+@media (max-width: 579px) {
+  .project-list { gap: 12px; }
+  .project-item > a {
+    display: grid;
+    grid-template-columns: 112px 1fr;
+    column-gap: 14px;
+    align-items: center;
+    padding: 10px;
+    border-radius: 16px;
+    background: var(--border-gradient-onyx);
+    border: 1px solid var(--jet);
+  }
+  .project-img { grid-row: 1 / span 2; margin-bottom: 0; border-radius: 10px; }
+  .project-item-icon-box { display: none; }
+  .project-title, .project-category { margin-left: 0; }
+  .project-title { align-self: end; font-size: var(--fs-6); font-weight: var(--fw-500); }
+  .project-category { align-self: start; font-size: var(--fs-8); margin-top: 2px; }
+}
