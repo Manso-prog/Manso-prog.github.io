@@ -1955,3 +1955,7 @@ textarea.form-input::-webkit-resizer { display: none; }
   .project-title { align-self: end; font-size: var(--fs-6); font-weight: var(--fw-500); }
   .project-category { align-self: start; font-size: var(--fs-8); margin-top: 2px; }
 }
+
+/* hide the page scrollbar (scrolling still works with wheel, touch and keys) */
+html, body { scrollbar-width: none; -ms-overflow-style: none; }
+html::-webkit-scrollbar, body::-webkit-scrollbar { display: none; width: 0; height: 0; }
